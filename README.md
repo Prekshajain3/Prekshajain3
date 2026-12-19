@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi, I'm Preksha Jain! 👋
 
-<!--
-**Prekshajain3/Prekshajain3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist | Python | SQL | Machine Learning | Generative AI
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about transforming data into meaningful insights and building intelligent solutions using Data Science and Generative AI.
+
+🚀 Technical Skills
+
+- Programming: Python, SQL
+- Data Analysis: Pandas, NumPy, Excel
+- Visualization: Matplotlib, Seaborn
+- Machine Learning: Scikit-learn
+- Generative AI: LLMs, RAG, Prompt Engineering
+
+📌 Featured Projects
+
+- Python IMDb Data Analysis
+- Wine Quality Prediction
+- Employee Salary Analysis
+- Swiggy Sales Analysis
+
+🎯 Areas of Interest
+
+- Data Science
+- Machine Learning
+- Generative AI & LLMs
+- Data Analytics
+
+📫 Connect With Me
+
+- GitHub: https://github.com/Prekshajain3
+
+---
+
+⭐ Thanks for visiting my profile!
