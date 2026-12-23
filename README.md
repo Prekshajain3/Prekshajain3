@@ -22,6 +22,7 @@ I'm passionate about transforming data into meaningful insights and building int
 📌 Featured Projects
 
 - Python IMDb Data Analysis
+- Forest fire analysis
 - Wine Quality Prediction
 - Employee Salary Analysis
 - Swiggy Sales Analysis
