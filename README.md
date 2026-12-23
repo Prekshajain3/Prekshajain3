@@ -18,7 +18,6 @@ I'm passionate about transforming data into meaningful insights and building int
 
 - Python IMDb Data Analysis
 - Forest fire analysis
-- AI Resume Analyzer
 - Wine Quality Prediction
 - Employee Salary Analysis
 - Swiggy Sales Analysis
